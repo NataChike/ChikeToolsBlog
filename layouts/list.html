@@ -1,0 +1,15 @@
+{{ define "title" }}ブログ一覧{{ end }}
+
+{{ define "main" }}
+<div class="container mt-4">
+  <h2>ブログ</h2>
+
+  <ul class="list-group">
+    {{ range .Pages.ByDate.Reverse }}
+      <li class="list-group-item">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

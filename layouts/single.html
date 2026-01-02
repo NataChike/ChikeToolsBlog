@@ -1,0 +1,11 @@
+{{ define "title" }}{{ .Title }}{{ end }}
+
+{{ define "main" }}
+<div class="container mt-4">
+  <article>
+    <h2>{{ .Title }}</h2>
+    {{ .Content }}
+  </article>
+</div>
+{{ end }}
+
