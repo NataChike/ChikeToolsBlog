@@ -1,0 +1,23 @@
+{{ define "main" }}
+
+<h1>ブログ</h1>
+
+{{/* サイトのすべてのセクションを取得 */}}
+{{ $sections := .Sections }}
+
+{{ range $sections }}
+  <h2>{{ .Title }}</h2>  {{/* セクション名がタイトルに */}}
+
+  <ul>
+    {{/* 各セクションの最新5記事 */}}
+    {{ range first 5 .Pages.ByDate.Reverse }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a> 
+        <small>{{ .Date.Format "2006-01-02" }}</small>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}
+
+{{ end }}
+
