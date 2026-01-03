@@ -11,8 +11,9 @@
   <link rel="stylesheet" href="/css/style.css">
 
   <!-- ページ固有CSS -->
-  {{ block "head-extra" . }}{{ end }}
-
+  {{ if .IsPage }}
+    <link rel="stylesheet" href="{{ "css/article.css" | relURL }}">
+  {{ end }}
   <link rel="canonical" href="https://chiketools.com/blog/">
   <meta name="description" content="ちけの便利ツールは、ドラゴンクエストXなどのゲームや日常に役立つ無料ツールを提供しています。">
   <meta name="keywords" content="DQX, ドラクエ10, ドラゴンクエストX, 職人計算機, ツール, 便利">
