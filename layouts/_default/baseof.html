@@ -13,6 +13,7 @@
   <!-- ページ固有CSS -->
   {{ if .IsPage }}
     <link rel="stylesheet" href="{{ "css/article.css" | relURL }}?v={{ now.Unix }}">
+    <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
   {{ end }}
 
   {{ if .IsHome }}
