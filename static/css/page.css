@@ -1,3 +1,8 @@
+/* ===== メインコンテンツ ===== */
+main {
+  background-color: #ffffff;
+}
+
 /* ===== 記事本体 ===== */
 main article {
   max-width: 720px;

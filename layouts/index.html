@@ -1,23 +1,47 @@
+{{ define "title" }}トップページ{{ end }}
+
 {{ define "main" }}
+<div class="container mt-5">
 
-<h1>ブログ</h1>
+  <h2 class="mb-4">カテゴリ</h2>
 
-{{/* サイトのすべてのセクションを取得 */}}
-{{ $sections := .Sections }}
+  <div class="row">
+    {{ range .Site.Sections }}
+      {{ if gt (len .Pages) 0 }}
+        <div class="col-md-6 col-lg-4 mb-4">
+          <section class="category-card h-100">
+            <div class="category-card-body">
 
-{{ range $sections }}
-  <h2>{{ .Title }}</h2>  {{/* セクション名がタイトルに */}}
+              <h3 class="category-card-title">
+                {{ .Title }}
+              </h3>
 
-  <ul>
-    {{/* 各セクションの最新5記事 */}}
-    {{ range first 5 .Pages.ByDate.Reverse }}
-      <li>
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a> 
-        <small>{{ .Date.Format "2006-01-02" }}</small>
-      </li>
+              <ul class="category-card-list">
+                {{ range first 3 (.Pages.ByDate.Reverse) }}
+                  <li class="category-card-item">
+                    <a href="{{ .RelPermalink }}">
+                      {{ .Title }}
+                    </a>
+                    <time>
+                      {{ .Date.Format "2006.01.02" }}
+                    </time>
+                  </li>
+                {{ end }}
+              </ul>
+
+            </div>
+
+            <div class="category-card-footer">
+              <a href="{{ .RelPermalink }}" class="more-link">
+                もっと見る →
+              </a>
+            </div>
+          </section>
+        </div>
+      {{ end }}
     {{ end }}
-  </ul>
-{{ end }}
+  </div>
 
+</div>
 {{ end }}
 

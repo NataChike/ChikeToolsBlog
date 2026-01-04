@@ -1,0 +1,55 @@
+.section-header {
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 1rem;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-description {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.post-list {
+  margin-top: 2rem;
+}
+
+.post-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.post-item:last-child {
+  border-bottom: none;
+}
+
+.post-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.post-title a {
+  color: #111827;
+  text-decoration: none;
+}
+
+.post-title a:hover {
+  text-decoration: underline;
+}
+
+.post-date {
+  font-size: 0.85rem;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.post-summary {
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
