@@ -1,35 +1,49 @@
-{{ define "title" }}
-{{ .Title }} | ブログ
-{{ end }}
+{{ define "title" }}ちけの便利ツール | ちけのブログ | {{ .Title }}{{ end }}
 
 {{ define "main" }}
 <div class="container mt-5">
 
-  <!-- カテゴリタイトル -->
-  <header class="section-header mb-4">
-    <h2 class="section-title">{{ .Title }}</h2>
+  <!-- カテゴリヘッダー -->
+  <div class="section-header mb-5">
+   <h2 class="section-title">{{ .Title }}</h2>
 
-    {{ with .Params.description }}
-      <p class="section-description">{{ . }}</p>
-    {{ end }}
-  </header>
+   {{ with .Params.description }}
+    <p class="section-description">{{ . }}</p>
+   {{ end }}
+</div>
 
-  <!-- 記事一覧 -->
-  <div class="post-list">
+  <!-- 記事カード一覧 -->
+  <div class="row">
     {{ range .Pages.ByDate.Reverse }}
-      <article class="post-item">
-        <h3 class="post-title">
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        </h3>
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="post-card h-100">
+          <div class="post-card-body">
 
-        <time class="post-date">
-          {{ .Date.Format "2006.01.02" }}
-        </time>
+            <h3 class="post-card-title">
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h3>
 
-        {{ with .Summary }}
-          <p class="post-summary">{{ . }}</p>
-        {{ end }}
-      </article>
+            <time class="post-card-date">
+              {{ .Date.Format "2006.01.02" }}
+            </time>
+
+            <p class="post-card-summary">
+              {{ if .Truncated }}
+                {{ .Summary }}
+              {{ else }}
+                {{ .Plain | truncate 120 }}
+              {{ end }}
+            </p>
+
+          </div>
+
+          <div class="post-card-footer">
+            <a href="{{ .RelPermalink }}" class="read-more">
+              記事を読む →
+            </a>
+          </div>
+        </article>
+      </div>
     {{ end }}
   </div>
 

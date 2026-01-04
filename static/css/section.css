@@ -1,11 +1,13 @@
+/* ===== カテゴリページ ===== */
+
 .section-header {
-  border-bottom: 2px solid #e5e7eb;
-  padding-bottom: 1rem;
+  margin-bottom: 2rem;
 }
 
 .section-title {
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827;
 }
 
 .section-description {
@@ -13,43 +15,67 @@
   font-size: 1rem;
 }
 
-.post-list {
-  margin-top: 2rem;
+/* ===== 記事カード ===== */
+
+.post-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.post-item {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid #e5e7eb;
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
 }
 
-.post-item:last-child {
-  border-bottom: none;
+.post-card-body {
+  padding: 20px;
+  flex-grow: 1;
 }
 
-.post-title {
-  font-size: 1.2rem;
-  margin-bottom: 0.3rem;
+.post-card-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
 }
 
-.post-title a {
+.post-card-title a {
   color: #111827;
   text-decoration: none;
 }
 
-.post-title a:hover {
+.post-card-title a:hover {
   text-decoration: underline;
 }
 
-.post-date {
-  font-size: 0.85rem;
+.post-card-date {
+  font-size: 0.8rem;
   color: #6b7280;
+  margin-bottom: 0.75rem;
   display: block;
-  margin-bottom: 0.6rem;
 }
 
-.post-summary {
+.post-card-summary {
   font-size: 0.95rem;
   color: #374151;
   line-height: 1.6;
+}
+
+.post-card-footer {
+  border-top: 1px solid #e5e7eb;
+  padding: 12px 20px;
+  text-align: right;
+}
+
+.read-more {
+  font-size: 0.9rem;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
 }
 
