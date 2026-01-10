@@ -1,5 +1,11 @@
 {{ define "title" }}ちけの便利ツール | ちけのブログ | {{ .Title }}{{ end }}
 
+{{ define "head-extra" }}
+    <link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
+    <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
+    <link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
+{{ end }}
+
 {{ define "main" }}
 <div class="container mt-4">
   <article>
@@ -9,3 +15,6 @@
 </div>
 {{ end }}
 
+{{ define "foot-extra" }}
+  <script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
+{{ end }}

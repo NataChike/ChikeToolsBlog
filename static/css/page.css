@@ -60,6 +60,12 @@ main article li {
   margin: 0.6em 0;
 }
 
+/* ===== 画像 ===== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 /* ===== 強調 ===== */
 main article strong {
   background: linear-gradient(transparent 70%, #ffeaa7 70%);
