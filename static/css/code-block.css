@@ -1,0 +1,99 @@
+/* ================================
+   コードブロック全体
+================================ */
+.highlight {
+  position: relative;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+/* 上部バー分の余白 */
+.highlight pre {
+  padding-top: 2.4rem;
+  overflow-x: auto;
+}
+
+/* ================================
+   言語表示（左上）
+================================ */
+.highlight::before {
+  content: attr(data-lang);
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.7rem;
+  color: #ccc;
+  background: #2d2d2d;
+  border-bottom-right-radius: 6px;
+  z-index: 2;
+  text-transform: uppercase;
+}
+
+/* ================================
+   Copyボタン（右上）
+================================ */
+.copy-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.7rem;
+  color: #ccc;
+  background: #2d2d2d;
+  border: none;
+  cursor: pointer;
+  border-bottom-left-radius: 6px;
+  z-index: 2;
+}
+
+.copy-button:hover {
+  color: #fff;
+}
+
+/* ================================
+   コード本体
+================================ */
+.highlight pre,
+.highlight code {
+  white-space: pre;
+  word-break: normal;
+}
+
+/* ================================
+   行番号（CSSカウンタ）
+================================ */
+.highlight code {
+  counter-reset: line;
+}
+
+.highlight code > span {
+  counter-increment: line;
+  display: block;
+}
+
+.highlight code > span::before {
+  content: counter(line);
+  display: inline-block;
+  width: 3em;
+  margin-right: 1em;
+  text-align: right;
+  color: #75715e;
+  user-select: none;
+}
+
+/* ================================
+   スマホ最適化
+================================ */
+@media (max-width: 768px) {
+  /* 行番号を非表示 */
+  .highlight code > span::before {
+    display: none;
+  }
+
+  /* フォント少し小さく */
+  .highlight {
+    font-size: 0.85rem;
+  }
+}
+

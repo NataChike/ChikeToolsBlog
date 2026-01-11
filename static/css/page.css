@@ -5,9 +5,9 @@ main {
 
 /* ===== 記事本体 ===== */
 main article {
-  max-width: 720px;
+  max-width: 1100px;
   margin: 3rem auto;
-  padding: 2.5rem 2rem;
+  padding: 2.5rem 2.5rem;
   background-color: #ffffff;
   color: #222;
   font-size: 16px;
@@ -30,6 +30,7 @@ main article h1 {
 /* ===== 段落 ===== */
 main article p {
   margin: 1.2em 0;
+  max-width: 75ch;
 }
 
 /* ===== 見出し ===== */
@@ -57,6 +58,12 @@ main article ol {
 
 main article li {
   margin: 0.6em 0;
+}
+
+/* ===== 画像 ===== */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 /* ===== 強調 ===== */
