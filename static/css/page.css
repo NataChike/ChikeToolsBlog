@@ -30,7 +30,7 @@ main article h1 {
 /* ===== 段落 ===== */
 main article p {
   max-width: 85ch;
-  margin: 1.2em auto;
+  margin: 1.2em 0;
 }
 
 /* ===== 見出し ===== */
