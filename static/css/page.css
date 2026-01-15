@@ -29,8 +29,8 @@ main article h1 {
 
 /* ===== 段落 ===== */
 main article p {
-  margin: 1.2em 0;
-  max-width: 75ch;
+  max-width: 85ch;
+  margin: 1.2em auto;
 }
 
 /* ===== 見出し ===== */
