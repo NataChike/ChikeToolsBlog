@@ -21,7 +21,7 @@
               </h3>
 
               <ul class="category-card-list">
-                {{ range first 3 (.Pages.ByDate.Reverse) }}
+                {{ range first 3 (.RegularPagesRecursive.ByDate.Reverse) }}
                   <li class="category-card-item">
                     <a href="{{ .RelPermalink }}">
                       {{ .Title }}
