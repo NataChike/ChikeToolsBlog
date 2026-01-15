@@ -5,7 +5,7 @@ main {
 
 /* ===== 記事本体 ===== */
 main article {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 3rem auto;
   padding: 2.5rem 2.5rem;
   background-color: #ffffff;
