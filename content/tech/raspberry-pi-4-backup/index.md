@@ -1,6 +1,6 @@
 ---
 title: "RaspberryPi4のバックアップを取ってみた"
-date: 2026-01-23
+date: 2026-01-22
 draft: false
 slug: "raspberry-pi-4-backup"
 ---
