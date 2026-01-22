@@ -1,6 +1,6 @@
 ---
 title: "OCRにおいてOpenAIが強すぎた件について"
-date: 2025-01-03
+date: 2026-01-03
 draft: false
 slug: "ocr-openai"
 ---

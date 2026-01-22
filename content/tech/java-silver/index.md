@@ -1,6 +1,6 @@
 ---
 title: "Oracle Java Silver 合格記"
-date: 2025-01-16
+date: 2026-01-16
 draft: false
 slug: "oracle-java-silver-pass"
 ---

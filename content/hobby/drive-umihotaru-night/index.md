@@ -1,6 +1,6 @@
 ---
 title: "海ほたる夜ドライブ"
-date: 2025-01-03
+date: 2026-01-03
 draft: false
 slug: "drive-umihotaru-night"
 ---

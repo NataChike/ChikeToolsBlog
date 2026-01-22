@@ -1,6 +1,6 @@
 ---
 title: "Redisを使ってみた"
-date: 2025-01-19
+date: 2026-01-19
 draft: false
 slug: "using-redis"
 ---
