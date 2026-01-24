@@ -7,6 +7,8 @@ slug: "oracle-java-silver-pass"
 
 今回はOracleJavaSilverに合格してきたので、勉強方法と試験中に意識していたことについて書いていこうと思います。
 
+<!--more-->
+
 ## そもそもOracleJavaSilverってなに？
 
 OracleJavaSilverはOracleが提供しているプログラミング言語Javaに関する資格です。
