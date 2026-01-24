@@ -6,3 +6,5 @@
     style = "monokai"
   [markup.goldmark.parser]
     hardLineBreak = true
+  [markup.goldmark.renderer]
+    unsafe = true
