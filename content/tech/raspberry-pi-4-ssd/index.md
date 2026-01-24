@@ -9,7 +9,6 @@ slug: "raspberry-pi-4-ssd"
 [RaspberryPi4のバックアップを取ってみた]({{< relref "raspberry-pi-4-backup" >}})
 
 ## SSDで起動するまでの流れ
-
 大まかなSSDで起動するまでの流れは次の通りです。
 1. SSDをラズパイに接続
 2. SSDのパーティション作成
