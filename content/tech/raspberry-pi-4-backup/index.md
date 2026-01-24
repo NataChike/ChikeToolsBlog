@@ -11,7 +11,6 @@ slug: "raspberry-pi-4-backup"
 
 今回のバックアップで使用するものは以下の通りです。
 - RaspberryPi4（4GB）
-- SSD（500GB）
 - PC（Windows11）
 - SDカード（32GB）
 - SDカードをPCに繋げるやつ（名前わかんない。。）
