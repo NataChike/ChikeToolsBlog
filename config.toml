@@ -4,6 +4,5 @@
     lineNos = false
     lineNumbersInTable = false
     style = "monokai"
-  [markup.goldmark.renderer]
-    hardWraps = true
-    unsafe = true
+  [markup.goldmark.parser]
+    hardLineBreak = true
