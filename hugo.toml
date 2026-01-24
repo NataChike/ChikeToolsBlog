@@ -4,3 +4,12 @@ title = 'ちけの便利ツール|ブログ'
 
 [permalinks]
   posts = "/:slug/"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    lineNumbersInTable = false
+    style = "monokai"
+  [markup.goldmark.renderer]
+    hardWraps = true
