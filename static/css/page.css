@@ -27,6 +27,13 @@ main article h1 {
   line-height: 1.3;
 }
 
+/* ===== サマリー ===== */
+.article-summary {
+  margin: 1.5rem 0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
 /* ===== 段落 ===== */
 main article p {
   max-width: 85ch;
@@ -102,10 +109,26 @@ main article a:hover {
 .toc ul {
   list-style: none;
   padding-left: 0;
+  margin-bottom: 0;
 }
 
 .toc li {
-  margin: 0.3em 0;
+  margin: 0.4em 0;
+}
+
+/* h2 相当（第1階層） */
+.toc > nav > ul > li > a,
+.toc > ul > li > a {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* h3 相当（第2階層） */
+.toc ul ul li a {
+  font-size: 0.8rem;
+  color: #666;
+  padding-left: 1em;
 }
 
 .toc a {
