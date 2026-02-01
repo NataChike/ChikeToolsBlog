@@ -152,11 +152,22 @@ main article a:hover {
 /* ===== サイドバー ===== */
 .sidebar {
   position: sticky;
-  top: 80px;
+  top: 90px;
 }
 
 .sidebar-box {
-  margin-bottom: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .toc-side a {
@@ -166,11 +177,23 @@ main article a:hover {
 .sidebar-category-list {
   list-style: none;
   padding-left: 0;
+  margin: 0;
 }
 
 .sidebar-category-list li {
-  margin: 0.4em 0;
+  margin: 0.4rem 0;
 }
+
+.sidebar-category-list a {
+  font-size: 0.85rem;
+  color: #333;
+  text-decoration: none;
+}
+
+.sidebar-category-list a:hover {
+  text-decoration: underline;
+}
+
 /* ===== モバイル対応 ===== */
 @media (max-width: 640px) {
   main article {
