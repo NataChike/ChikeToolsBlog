@@ -143,10 +143,18 @@ main article a:hover {
 
 /* ===== 記事内目次 ===== */
 .toc-inline {
+  margin-top: 0;
+  padding-top: 0;
   margin: 2rem 0;
   padding: 1.5rem;
   background: #f8fafc;
   border-radius: 8px;
+}
+
+/* もし li が余計にスペースを持つ場合 */
+.toc-inline ul > li:first-child,
+.toc-side ul > li:first-child {
+  margin-top: 0;
 }
 
 /* ===== サイドバー ===== */
