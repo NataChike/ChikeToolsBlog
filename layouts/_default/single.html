@@ -1,20 +1,66 @@
-{{ define "title" }}ちけの便利ツール | ちけのブログ | {{ .Title }}{{ end }}
+{{ define "title" }}
+ちけの便利ツール | ちけのブログ | {{ .Title }}
+{{ end }}
 
 {{ define "head-extra" }}
-    <link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
-    <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
-    <link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
 {{ end }}
 
 {{ define "main" }}
 <div class="container mt-4">
-  <article>
-    <h1>{{ .Title }}</h1>
-    {{ .Content }}
-  </article>
+  <div class="row">
+
+    <!-- ===== 本文 ===== -->
+    <div class="col-lg-9">
+      <article>
+        <h1>{{ .Title }}</h1>
+
+        {{ if .TableOfContents }}
+        <nav class="toc toc-inline">
+          <h2>目次</h2>
+          {{ .TableOfContents }}
+        </nav>
+        {{ end }}
+
+        {{ .Content }}
+      </article>
+    </div>
+
+    <!-- ===== サイドバー ===== -->
+    <aside class="col-lg-3 d-none d-lg-block">
+      <div class="sidebar">
+
+        {{ if .TableOfContents }}
+        <section class="sidebar-box">
+          <h3>目次</h3>
+          <nav class="toc toc-side">
+            {{ .TableOfContents }}
+          </nav>
+        </section>
+        {{ end }}
+
+        <section class="sidebar-box">
+          <h3>ジャンル</h3>
+          <ul class="sidebar-category-list">
+            {{ range .Site.Sections }}
+            <li>
+              <a href="{{ .RelPermalink }}">
+                {{ .Title }}
+              </a>
+            </li>
+            {{ end }}
+          </ul>
+        </section>
+
+      </div>
+    </aside>
+
+  </div>
 </div>
 {{ end }}
 
 {{ define "foot-extra" }}
-  <script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
+<script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
 {{ end }}

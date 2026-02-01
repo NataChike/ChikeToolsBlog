@@ -98,6 +98,56 @@ main article a:hover {
   text-decoration: none;
 }
 
+/* ===== 目次共通 ===== */
+.toc ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.toc li {
+  margin: 0.3em 0;
+}
+
+.toc a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.toc a:hover {
+  color: #2563eb;
+}
+
+/* ===== 記事内目次 ===== */
+.toc-inline {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+/* ===== サイドバー ===== */
+.sidebar {
+  position: sticky;
+  top: 80px;
+}
+
+.sidebar-box {
+  margin-bottom: 2rem;
+}
+
+.toc-side a {
+  font-size: 0.85rem;
+}
+
+.sidebar-category-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-category-list li {
+  margin: 0.4em 0;
+}
 /* ===== モバイル対応 ===== */
 @media (max-width: 640px) {
   main article {
