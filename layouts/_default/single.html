@@ -30,7 +30,7 @@
         </nav>
         {{ end }}
 
-        {{ .Content }}
+        {{ .Content | replaceRE "(?s)^.*?<!--more-->" "" }}
       </article>
     </div>
 
