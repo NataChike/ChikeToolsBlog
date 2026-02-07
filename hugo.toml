@@ -1,6 +1,6 @@
 baseURL = 'https://chiketools.com/blog/'
 languageCode = 'ja'
-title = 'ちけの便利ツール | ちけのブログ'
+title = 'ちけのブログ | ちけの便利ツール'
 enableRobotsTXT = true
 
 [permalinks]
