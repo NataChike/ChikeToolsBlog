@@ -3,6 +3,9 @@ languageCode = 'ja'
 title = 'ちけのブログ | ちけの便利ツール'
 enableRobotsTXT = true
 
+[params]
+description = "ちけのブログはちけの便利ツールの管理者がIT技術や趣味についての記事を書いています。"
+
 [permalinks]
   posts = "/:slug/"
 

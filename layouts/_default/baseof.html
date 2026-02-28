@@ -12,15 +12,15 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ now.Unix }}">
 
-  <link rel="canonical" href="https://chiketools.com/blog/">
-  <meta name="description" content="ちけの便利ツールは、ドラゴンクエストXなどのゲームや日常に役立つ無料ツールを提供しています。">
-  <meta name="keywords" content="DQX, ドラクエ10, ドラゴンクエストX, 職人計算機, ツール, 便利">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta name="keywords" content="ブログ, Springboot, Angular, 車, 自動車, インプレッサ, RaspberryPi, Redis">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta property="og:title" content="DQX | 職人計算機">
+  <meta property="og:title" content="{{ block "title" . }}ちけのブログ | ちけの便利ツール{{ end }}">
   <meta property="og:description"
-        content="ちけの便利ツールは、ドラゴンクエストXなどのゲームや日常に役立つ無料ツールを提供しています。">
-  <meta property="og:url" content="https://chiketools.com/blog/">
+        content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:type" content="website">
 
   <meta name="google-site-verification"
