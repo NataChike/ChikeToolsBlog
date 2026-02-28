@@ -17,11 +17,11 @@
   <meta name="keywords" content="ブログ, Springboot, Angular, 車, 自動車, インプレッサ, RaspberryPi, Redis">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta property="og:title" content="{{ block "title" . }}ちけのブログ | ちけの便利ツール{{ end }}">
+  <meta property="og:title" content="{{ .Title }} | ちけの便利ツール">
   <meta property="og:description"
         content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="article">
 
   <meta name="google-site-verification"
         content="dIrrBwLV2o-NdNuDC0CJnG01g4_RXQ8My1fXKS4EgAc">
