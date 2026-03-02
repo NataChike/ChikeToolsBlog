@@ -1,6 +1,6 @@
 ---
 title: "【Spring Boot】DB接続情報をGitHubに公開しない方法2選"
-date: 2026-03-03
+date: 2026-03-02
 draft: false
 slug: "spring-boot-db-credentials-github"
 ---
