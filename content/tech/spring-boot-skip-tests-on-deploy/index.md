@@ -33,6 +33,7 @@ mvn clean package -DskipTests
 しかし、
 - 環境依存の設定がある
 - 本番用の情報をGitHubに置いていない
+
 といった場合、テストでエラーになってビルドが止まることがあります。
 そんなときに使えるのが -DskipTests です。
 
