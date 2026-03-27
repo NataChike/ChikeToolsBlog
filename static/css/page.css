@@ -56,13 +56,6 @@ main article h3 {
   font-weight: 700;
 }
 
-/* ===== リスト ===== */
-/* main article ul,
-main article ol {
-  margin: 1.5em 0;
-  padding-left: 1.5em;
-} */
-
 main article li {
   margin: 0.6em 0;
 }
@@ -71,6 +64,8 @@ main article li {
 img {
   max-width: 100%;
   height: auto;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
 }
 
 /* ===== 強調 ===== */
