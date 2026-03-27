@@ -61,7 +61,7 @@ main article li {
 }
 
 /* ===== 画像 ===== */
-img {
+article img {
   max-width: 100%;
   height: auto;
   border: 2px solid #e5e7eb;
