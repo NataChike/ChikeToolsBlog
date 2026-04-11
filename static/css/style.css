@@ -56,14 +56,6 @@ header {
 .menu a:hover {
 	color: #ffffff;
 }
-.contact a {
-	color: darkgrey;
-	font-size: 20px;
-}
-
-.contact a:hover {
-	color: #ffffff;
-}
 
 strong {
 	color: #ffffff;
@@ -153,28 +145,16 @@ h2.subtitle {
 
 /* スマホ用（幅768px未満） */
 @media (max-width: 767.98px) {
+	section.flex-grow-1 {
+		margin-top: 8px;
+	}
+
 	header {
-		margin-bottom: 8px;
+		margin-bottom: 0px;
 	}
 
 	div.left-column {
 		margin-top: 8px;
-	}
-
-	header h1 {
-		flex: 0 0 70%;
-	}
-
-	.icon img {
-		flex: 0 0 30%;
-	}
-
-	.contact a {
-		color: #373737;
-	}
-
-	.contact a:hover {
-		color: #aaaaaa;
 	}
 }
 

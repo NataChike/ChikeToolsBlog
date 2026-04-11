@@ -47,10 +47,13 @@
     <h1 class="page-title">ちけのブログ</h1>
 
     <!-- 右：お問い合わせ -->
-    <div class="contact d-none d-md-block">
-      <a href="/contact" class="text-decoration-none">
-        <i class="bi bi-envelope-fill"></i> お問い合わせ
-      </a>
+    <div class="menu d-none d-md-flex align-items-center gap-4 text-decoration-none">
+			<a href="/profile">
+				<i class="bi bi-person-circle"></i> 管理者プロフィール
+			</a>
+			<a href="/contact">
+				<i class="bi bi-envelope-fill"></i> お問い合わせ
+			</a>
     </div>
     <div class="d-flex d-md-none align-items-center">
       <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu"
@@ -59,6 +62,23 @@
       </button>
     </div>
   </header>
+  <div class="collapse d-md-none" id="mobileMenu">
+    <div class="bg-light border-top p-3">
+      <ul class="list-unstyled mb-0">
+				<!-- 共通 -->
+				<li>
+					<a href="/profile">
+						<i class="bi bi-person-circle"></i> プロフィール
+					</a>
+				</li>
+				<li>
+					<a href="/contact" class="d-block text-decoration-none">
+						<i class="bi bi-envelope-fill"></i> お問い合わせ
+					</a>
+				</li>
+      </ul>
+    </div>
+  </div>
   <!-- ヘッダー直下広告（PC） -->
   <div class="d-none d-md-block text-center my-2">
     <div id="im-d20e4fa6c9d84263b4a64e726dee32d8">
@@ -66,20 +86,8 @@
       <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928335, type: "banner", display: "inline", elementid: "im-d20e4fa6c9d84263b4a64e726dee32d8" })</script>
     </div>
   </div>
-  <div class="collapse d-md-none" id="mobileMenu">
-    <div class="bg-light border-top p-3">
-      <ul class="list-unstyled mb-0">
-        <li>
-          <a href="/contact" class="d-block text-decoration-none">
-            <i class="bi bi-envelope-fill"></i> お問い合わせ
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-
   <!-- メイン -->
-  <main class="container-fluid flex-grow-1 my-4">
+  <main class="container-fluid flex-grow-1">
     <div class="row">
       <!-- 左サイドバー -->
       <div class="col-lg-2 d-none d-lg-block">
