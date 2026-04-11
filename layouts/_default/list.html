@@ -1,54 +1,53 @@
-{{ define "title" }}ちけの便利ツール | ちけのブログ | {{ .Title }}{{ end }}
+{{ define "title" }}
+ちけの便利ツール | ちけのブログ | {{ .Title }}
+{{ end }}
 
 {{ define "head-extra" }}
-    <link rel="stylesheet" href="{{ "css/section.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/section.css" | relURL }}?v={{ now.Unix }}">
 {{ end }}
 
 {{ define "main" }}
-  <!-- カテゴリヘッダー -->
-  <div class="section-header mb-5">
-   <h2 class="section-title">{{ .Title }}</h2>
+<!-- カテゴリヘッダー -->
+<div class="section-header mb-5">
+  <h2 class="section-title">{{ .Title }}</h2>
 
-   {{ with .Params.description }}
-    <p class="section-description">{{ . }}</p>
-   {{ end }}
+  {{ with .Params.description }}
+  <p class="section-description">{{ . }}</p>
+  {{ end }}
 </div>
 
-  <!-- 記事カード一覧 -->
-  <div class="row">
-    {{ range .Pages.ByDate.Reverse }}
-      <div class="col-md-6 col-lg-4 mb-4">
-        <article class="post-card h-100">
-          <div class="post-card-body">
+<!-- 記事カード一覧 -->
+<div class="row">
+  {{ range .Pages.ByDate.Reverse }}
+  <div class="col-md-6 col-lg-4 mb-4">
+    <article class="post-card h-100">
+      <div class="post-card-body">
 
-            <h3 class="post-card-title">
-              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-            </h3>
+        <h3 class="post-card-title">
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </h3>
 
-            <time class="post-card-date">
-              {{ .Date.Format "2006.01.02" }}
-            </time>
+        <time class="post-card-date">
+          {{ .Date.Format "2006.01.02" }}
+        </time>
 
-            <p class="post-card-summary">
-              {{ if .Truncated }}
-                {{ .Summary }}
-              {{ else }}
-                {{ .Plain | truncate 120 }}
-              {{ end }}
-            </p>
+        <p class="post-card-summary">
+          {{ if .Truncated }}
+          {{ .Summary }}
+          {{ else }}
+          {{ .Plain | truncate 120 }}
+          {{ end }}
+        </p>
 
-          </div>
-
-          <div class="post-card-footer">
-            <a href="{{ .RelPermalink }}" class="read-more">
-              記事を読む →
-            </a>
-          </div>
-        </article>
       </div>
-    {{ end }}
-  </div>
 
+      <div class="post-card-footer">
+        <a href="{{ .RelPermalink }}" class="read-more">
+          記事を読む →
+        </a>
+      </div>
+    </article>
+  </div>
+  {{ end }}
 </div>
 {{ end }}
-
