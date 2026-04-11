@@ -29,7 +29,33 @@ header {
 	/* 比率を維持 */
 	object-fit: contain;
 }
+.menu a {
+	color: darkgrey;
+	font-size: 20px;
+	text-decoration: none;
+}
 
+.menu form {
+	color: darkgrey;
+	font-size: 20px;
+	text-decoration: none;
+}
+
+.menu button {
+	color: darkgrey;
+	font-size: 20px;
+	text-decoration: none;
+}
+
+.menu span {
+	color: darkgrey;
+	font-size: 20px;
+	text-decoration: none;
+}
+
+.menu a:hover {
+	color: #ffffff;
+}
 .contact a {
 	color: darkgrey;
 	font-size: 20px;
