@@ -5,10 +5,8 @@
 {{ end }}
 
 {{ define "main" }}
-<div class="container mt-5">
-
+<div class="col-lg-8 col-12">
   <h2 class="mb-4">カテゴリ</h2>
-
   <div class="row">
     {{ range .Site.Sections }}
       {{ if gt (len .Pages) 0 }}
