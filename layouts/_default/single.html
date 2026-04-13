@@ -3,66 +3,86 @@
 {{ end }}
 
 {{ define "head-extra" }}
-<link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/page.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/syntax.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/code-block.css" | relURL }}?v={{ now.Unix }}">
 {{ end }}
 
 {{ define "main" }}
 
-  <!-- 本文 -->
-  <div class="col-lg-6 col-12">
-    <article class="article-content">
-      <h1>{{ .Title }}</h1>
-
-      {{ if .Summary }}
-      <div class="article-summary mb-4">
-        {{ .Summary }}
+<!-- 本文 -->
+<div class="col-lg-6 col-12">
+  <article class="article-content">
+    <h1>{{ .Title }}</h1>
+    <!-- ヘッダー直下広告（スマホ） -->
+    <div class="d-block d-md-none text-center my-2">
+      <div id="im-bc76e2b9b79441df8972437b3d99bb81">
+        <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-bc76e2b9b79441df8972437b3d99bb81" })</script>
       </div>
-      {{ end }}
+    </div>
+    {{ if .Summary }}
+    <div class="article-summary mb-4">
+      {{ .Summary }}
+    </div>
+    <!-- サマリー下広告（スマホ） -->
+    <div class="d-block d-md-none text-center my-2">
+      <div id="im-e74d36f0833e4fc7a3c2d9f895c45041">
+        <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928450, type: "banner", display: "inline", elementid: "im-e74d36f0833e4fc7a3c2d9f895c45041" })</script>
+      </div>
+    </div>
+    {{ end }}
 
-      {{ if .TableOfContents }}
-      <nav class="toc toc-inline mb-4">
-        <h2 class="toc-title">目次</h2>
+    {{ if .TableOfContents }}
+    <nav class="toc toc-inline mb-4">
+      <h2 class="toc-title">目次</h2>
+      {{ .TableOfContents }}
+    </nav>
+    <!-- 目次直下広告（スマホ） -->
+    <div class="d-block d-md-none text-center my-2">
+      <div id="im-c69270510dab4ace888edc3ff889546a">
+        <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-c69270510dab4ace888edc3ff889546a" })</script>
+      </div>
+    </div>
+    {{ end }}
+
+    {{ .ContentWithoutSummary }}
+  </article>
+</div>
+
+<!-- サイドバー -->
+<aside class="col-lg-2 d-none d-lg-block">
+  <div class="sidebar">
+
+    {{ if .TableOfContents }}
+    <section class="sidebar-box mb-4">
+      <h3 class="sidebar-title">目次</h3>
+      <nav class="toc toc-side">
         {{ .TableOfContents }}
       </nav>
-      {{ end }}
+    </section>
+    {{ end }}
 
-      {{ .ContentWithoutSummary }}
-    </article>
+    <section class="sidebar-box">
+      <h3 class="sidebar-title">ジャンル</h3>
+      <ul class="sidebar-category-list">
+        {{ range .Site.Sections }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            {{ .Title }}
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+
   </div>
-
-  <!-- サイドバー -->
-  <aside class="col-lg-2 d-none d-lg-block">
-    <div class="sidebar">
-
-      {{ if .TableOfContents }}
-      <section class="sidebar-box mb-4">
-        <h3 class="sidebar-title">目次</h3>
-        <nav class="toc toc-side">
-          {{ .TableOfContents }}
-        </nav>
-      </section>
-      {{ end }}
-
-      <section class="sidebar-box">
-        <h3 class="sidebar-title">ジャンル</h3>
-        <ul class="sidebar-category-list">
-          {{ range .Site.Sections }}
-          <li>
-            <a href="{{ .RelPermalink }}">
-              {{ .Title }}
-            </a>
-          </li>
-          {{ end }}
-        </ul>
-      </section>
-
-    </div>
-  </aside>
+</aside>
 
 {{ end }}
 
 {{ define "foot-extra" }}
-<script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
+<script src="{{ " js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
 {{ end }}

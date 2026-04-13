@@ -6,12 +6,12 @@
 
   <title>{{ block "title" . }}ちけのブログ | ちけの便利ツール{{ end }}</title>
   <!-- favicon -->
-  <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
+  <link rel="icon" type="image/x-icon" href="{{ " favicon.ico" | relURL }}">
 
   <!-- 共通CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ " css/style.css" | relURL }}?v={{ now.Unix }}">
 
   <link rel="canonical" href="{{ .Permalink }}">
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
@@ -48,12 +48,12 @@
 
     <!-- 右：お問い合わせ -->
     <div class="menu d-none d-md-flex align-items-center gap-4 text-decoration-none">
-			<a href="/profile">
-				<i class="bi bi-person-circle"></i> 管理者プロフィール
-			</a>
-			<a href="/contact">
-				<i class="bi bi-envelope-fill"></i> お問い合わせ
-			</a>
+      <a href="/profile">
+        <i class="bi bi-person-circle"></i> 管理者プロフィール
+      </a>
+      <a href="/contact">
+        <i class="bi bi-envelope-fill"></i> お問い合わせ
+      </a>
     </div>
     <div class="d-flex d-md-none align-items-center">
       <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu"
@@ -65,17 +65,17 @@
   <div class="collapse d-md-none" id="mobileMenu">
     <div class="bg-light border-top p-3">
       <ul class="list-unstyled mb-0">
-				<!-- 共通 -->
-				<li>
-					<a href="/profile">
-						<i class="bi bi-person-circle"></i> プロフィール
-					</a>
-				</li>
-				<li>
-					<a href="/contact" class="d-block text-decoration-none">
-						<i class="bi bi-envelope-fill"></i> お問い合わせ
-					</a>
-				</li>
+        <!-- 共通 -->
+        <li>
+          <a href="/profile">
+            <i class="bi bi-person-circle"></i> プロフィール
+          </a>
+        </li>
+        <li>
+          <a href="/contact" class="d-block text-decoration-none">
+            <i class="bi bi-envelope-fill"></i> お問い合わせ
+          </a>
+        </li>
       </ul>
     </div>
   </div>
@@ -86,31 +86,54 @@
       <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928335, type: "banner", display: "inline", elementid: "im-d20e4fa6c9d84263b4a64e726dee32d8" })</script>
     </div>
   </div>
+  <!-- ヘッダー直下広告（スマホ） -->
+  <div class="d-block d-md-none text-center my-2">
+    <div id="im-08d6211af98548f5bec7889286776e42">
+      <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-08d6211af98548f5bec7889286776e42" })</script>
+    </div>
+  </div>
+  <!-- オーバーレイ広告（スマホ） -->
+  <div class="d-block d-md-none text-center my-2">
+    <div
+      style="position:fixed; bottom:0;left:0;right:0;width:100%;background: rgba(0, 0, 0, 0.7); z-index:99998;text-align:center;transform:translate3d(0, 0, 0);">
+      <div style="margin:auto;z-index:99999;">
+        <div id="im-1425ef820c4949c0b746e391da979e5a">
+          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928451, type: "banner", display: "inline", elementid: "im-1425ef820c4949c0b746e391da979e5a" })</script>
+        </div>
+      </div>
+    </div>
+  </div>
   <!-- メイン -->
   <main class="container-fluid flex-grow-1">
     <div class="row">
       <!-- 左サイドバー -->
       <div class="col-lg-2 d-none d-lg-block">
         <div class="position-sticky text-center" style="top:20px;">
-
-          <div id="im-34b9ad53a2f04e98955b0c243d55d8a2">
+          <div id="im-f3d4f04f0aef4da2a5a129e038c86895">
             <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-34b9ad53a2f04e98955b0c243d55d8a2" })</script>
+            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928367, type: "banner", display: "inline", elementid: "im-f3d4f04f0aef4da2a5a129e038c86895" })</script>
           </div>
-
         </div>
       </div>
-      {{ block "main" . }}{{ end }}
-      <!-- 右サイドバー -->
-      <div class="col-lg-2 d-none d-lg-block">
-        <div class="position-sticky text-center" style="top:20px;">
-
-          <div id="im-34b9ad53a2f04e98955b0c243d55d8a2">
-            <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-34b9ad53a2f04e98955b0c243d55d8a2" })</script>
-          </div>
-
+    </div>
+    {{ block "main" . }}{{ end }}
+    <!-- 右サイドバー -->
+    <div class="col-lg-2 d-none d-lg-block">
+      <div class="position-sticky text-center" style="top:20px;">
+        <div id="im-7f5f073e39424993925373fc399803a4">
+          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-7f5f073e39424993925373fc399803a4" })</script>
         </div>
+      </div>
+    </div>
+    </div>
+    <!-- フッター直上広告（スマホ）-->
+    <div class="d-block d-md-none text-center my-2">
+      <div id="im-a5b02b0f6d224b1bb0928c5b72d1cc4d">
+        <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928450, type: "banner", display: "inline", elementid: "im-a5b02b0f6d224b1bb0928c5b72d1cc4d" })</script>
       </div>
     </div>
   </main>
