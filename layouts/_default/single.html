@@ -14,13 +14,6 @@
 <div class="col-lg-6 col-12">
   <article class="article-content">
     <h1>{{ .Title }}</h1>
-    <!-- ヘッダー直下広告（スマホ） -->
-    <div class="d-block d-md-none text-center my-2">
-      <div id="im-bc76e2b9b79441df8972437b3d99bb81">
-        <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-bc76e2b9b79441df8972437b3d99bb81" })</script>
-      </div>
-    </div>
     {{ if .Summary }}
     <div class="article-summary mb-4">
       {{ .Summary }}
@@ -84,5 +77,5 @@
 {{ end }}
 
 {{ define "foot-extra" }}
-<script src="{{ " js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
+<script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
 {{ end }}

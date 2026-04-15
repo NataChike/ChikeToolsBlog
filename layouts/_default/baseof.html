@@ -6,7 +6,7 @@
 
   <title>{{ block "title" . }}ちけのブログ | ちけの便利ツール{{ end }}</title>
   <!-- favicon -->
-  <link rel="icon" type="image/x-icon" href="{{ " favicon.ico" | relURL }}">
+  <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
 
   <!-- 共通CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -117,17 +117,16 @@
           </div>
         </div>
       </div>
-    </div>
-    {{ block "main" . }}{{ end }}
-    <!-- 右サイドバー -->
-    <div class="col-lg-2 d-none d-lg-block">
-      <div class="position-sticky text-center" style="top:20px;">
-        <div id="im-7f5f073e39424993925373fc399803a4">
-          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-7f5f073e39424993925373fc399803a4" })</script>
+      {{ block "main" . }}{{ end }}
+      <!-- 右サイドバー -->
+      <div class="col-lg-2 d-none d-lg-block">
+        <div class="position-sticky text-center" style="top:20px;">
+          <div id="im-7f5f073e39424993925373fc399803a4">
+            <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-7f5f073e39424993925373fc399803a4" })</script>
+          </div>
         </div>
       </div>
-    </div>
     </div>
     <!-- フッター直上広告（スマホ）-->
     <div class="d-block d-md-none text-center my-2">
