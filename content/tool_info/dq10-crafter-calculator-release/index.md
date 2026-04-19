@@ -16,7 +16,7 @@ keywords: ["ドラクエ10", "DQX", "職人計算", "木工職人", "さいほ�
 この記事では、このツールでできることを紹介します。
 
 ↓以下からアクセスして使ってみてください！
-[DQX職人計算機](https://chiketools.com/dq10/crafter-calculator/)
+[DQX | 職人計算機](https://chiketools.com/dq10/crafter-calculator/)
 
 <!--more-->
 
