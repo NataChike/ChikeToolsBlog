@@ -68,12 +68,6 @@ article img {
   border-radius: 12px;
 }
 
-/* ===== 強調 ===== */
-main article strong {
-  background: linear-gradient(transparent 70%, #ffeaa7 70%);
-  font-weight: 700;
-}
-
 /* ===== 引用 ===== */
 main article blockquote {
   margin: 2em 0;
