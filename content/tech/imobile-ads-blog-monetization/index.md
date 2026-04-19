@@ -6,7 +6,7 @@ slug: "imobile-ads-blog-monetization"
 ---
 
 今回は、本サイトにも導入した広告サービス
-**「i-mobile」**について紹介します。
+**i-mobile**について紹介します。
 
 もともとはGoogle AdSenseを使おうと思っていたのですが、
 いくつかの理由から別の広告サービスを選びました。
