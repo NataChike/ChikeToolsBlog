@@ -3,6 +3,7 @@ title: "【ブログ収益化】AdSenseの代わりにi-mobile広告を導入し
 date: 2026-04-19
 draft: false
 slug: "imobile-ads-blog-monetization"
+keywords: ["i-mobile", "広告", "アフィリエイト", "Google Adsense", "アドセンス"]
 ---
 
 今回は、本サイトにも導入した広告サービス

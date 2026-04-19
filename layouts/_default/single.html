@@ -6,6 +6,7 @@
 <link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
 <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
 <link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
+<meta name="keywords" content="{{ delimit .Params.keywords ", " }}">
 {{ end }}
 
 {{ define "main" }}
