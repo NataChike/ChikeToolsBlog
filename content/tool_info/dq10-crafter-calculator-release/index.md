@@ -37,7 +37,7 @@ keywords: ["ドラクエ10", "DQX", "職人計算", "木工職人", "さいほ�
 
 間違ったアイテムを選択した場合は、選択済み作成物にある間違ったアイテムを✖︎で削除。
 
-![アイテム削除画面](dq10-crafter-calculator-item-delete.png)
+![アイテム削除画面](dq10-crafter-calculator-delete-item.png)
 
 「リセット」ボタンを押すことで選択済み作成物を全削除できます。
 
