@@ -1,6 +1,6 @@
 ---
 title: "【Raspberry Pi】SambaでNASを構築してスマホの容量不足を解消する"
-date: 2026-04-27
+date: 2026-04-26
 draft: false
 slug: "raspberry-pi-samba-nas-setup"
 keywords: ["rasberrypi", "samba", "nas", "ssd"]
