@@ -3,9 +3,9 @@
 {{ end }}
 
 {{ define "head-extra" }}
-<link rel="stylesheet" href="{{ " css/page.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ " css/syntax.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ " css/code-block.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
 {{ with .Params.keywords }}
 <meta name="keywords" content="{{ delimit . " , " }}">
 {{ end }}
