@@ -6,12 +6,12 @@
 
   <title>{{ block "title" . }}ちけのブログ | ちけの便利ツール{{ end }}</title>
   <!-- favicon -->
-  <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
+  <link rel="icon" type="image/x-icon" href="{{ " favicon.ico" | relURL }}">
 
   <!-- 共通CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ " css/style.css" | relURL }}?v={{ now.Unix }}">
 
   <link rel="canonical" href="{{ .Permalink }}">
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
@@ -78,60 +78,51 @@
       </ul>
     </div>
   </div>
-  <!-- ヘッダー直下広告（PC） -->
+  <!-- ブログ-ヘッダー下1-PC -->
   <div class="d-none d-md-block text-center my-2">
-    <div id="im-d20e4fa6c9d84263b4a64e726dee32d8">
+    <div id="im-491235ece72742c2a8ec1d0cfce2ab5f">
       <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928335, type: "banner", display: "inline", elementid: "im-d20e4fa6c9d84263b4a64e726dee32d8" })</script>
+      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1930045, type: "banner", display: "inline", elementid: "im-491235ece72742c2a8ec1d0cfce2ab5f" })</script>
     </div>
   </div>
-  <!-- ヘッダー直下広告（スマホ） -->
+  <!-- ブログ-ヘッダー下1-SP -->
   <div class="d-block d-md-none text-center my-2">
-    <div id="im-08d6211af98548f5bec7889286776e42">
+    <div id="im-0019723f87a742e099ff7e7a54aea0e8">
       <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-08d6211af98548f5bec7889286776e42" })</script>
+      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930041, type: "banner", display: "inline", elementid: "im-0019723f87a742e099ff7e7a54aea0e8" })</script>
     </div>
   </div>
-  <!-- オーバーレイ広告（スマホ） -->
+  <!-- ブログ-ヘッダー下2-SP -->
   <div class="d-block d-md-none text-center my-2">
-    <div
-      style="position:fixed; bottom:0;left:0;right:0;width:100%;background: rgba(0, 0, 0, 0.7); z-index:99998;text-align:center;transform:translate3d(0, 0, 0);">
-      <div style="margin:auto;z-index:99999;">
-        <div id="im-1425ef820c4949c0b746e391da979e5a">
-          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928451, type: "banner", display: "inline", elementid: "im-1425ef820c4949c0b746e391da979e5a" })</script>
-        </div>
-      </div>
+    <div id="im-81d961e0cf90468ba1b5ccf16f4f3d77">
+      <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+      <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930040, type: "banner", display: "inline", elementid: "im-81d961e0cf90468ba1b5ccf16f4f3d77" })</script>
     </div>
   </div>
   <!-- メイン -->
   <main class="container-fluid flex-grow-1">
     <div class="row">
-      <!-- 左サイドバー -->
+      <!-- ブログ-サイドバー左1-SP -->
       <div class="col-lg-2 d-none d-lg-block">
-        <div class="position-sticky text-center" style="top:20px;">
-          <div id="im-f3d4f04f0aef4da2a5a129e038c86895">
-            <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928367, type: "banner", display: "inline", elementid: "im-f3d4f04f0aef4da2a5a129e038c86895" })</script>
-          </div>
+        <div id="im-f05b3dcaff3a4a189e7695d82343b3b9">
+          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1930047, type: "banner", display: "inline", elementid: "im-f05b3dcaff3a4a189e7695d82343b3b9" })</script>
         </div>
       </div>
       {{ block "main" . }}{{ end }}
-      <!-- 右サイドバー -->
+      <!-- ブログ-サイドバー右1-SP -->
       <div class="col-lg-2 d-none d-lg-block">
-        <div class="position-sticky text-center" style="top:20px;">
-          <div id="im-7f5f073e39424993925373fc399803a4">
-            <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-            <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1928336, type: "banner", display: "inline", elementid: "im-7f5f073e39424993925373fc399803a4" })</script>
-          </div>
+        <div id="im-dbdefff183444a00b301048ccdd038c5">
+          <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
+          <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1930046, type: "banner", display: "inline", elementid: "im-dbdefff183444a00b301048ccdd038c5" })</script>
         </div>
       </div>
     </div>
-    <!-- フッター直上広告（スマホ）-->
+    <!-- ブログ-フッター上1-SP-->
     <div class="d-block d-md-none text-center my-2">
-      <div id="im-a5b02b0f6d224b1bb0928c5b72d1cc4d">
+      <div id="im-5ebc4a5f725e43e79846639d94010dfe">
         <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928450, type: "banner", display: "inline", elementid: "im-a5b02b0f6d224b1bb0928c5b72d1cc4d" })</script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930044, type: "banner", display: "inline", elementid: "im-5ebc4a5f725e43e79846639d94010dfe" })</script>
       </div>
     </div>
   </main>

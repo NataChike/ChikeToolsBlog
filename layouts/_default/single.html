@@ -3,11 +3,11 @@
 {{ end }}
 
 {{ define "head-extra" }}
-<link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}?v={{ now.Unix }}">
-<link rel="stylesheet" href="{{ "css/code-block.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/page.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/syntax.css" | relURL }}?v={{ now.Unix }}">
+<link rel="stylesheet" href="{{ " css/code-block.css" | relURL }}?v={{ now.Unix }}">
 {{ with .Params.keywords }}
-  <meta name="keywords" content="{{ delimit . ", " }}">
+<meta name="keywords" content="{{ delimit . " , " }}">
 {{ end }}
 {{ end }}
 
@@ -21,11 +21,11 @@
     <div class="article-summary mb-4">
       {{ .Summary }}
     </div>
-    <!-- サマリー下広告（スマホ） -->
+    <!-- ブログ-サマリー下1-SP -->
     <div class="d-block d-md-none text-center my-2">
-      <div id="im-e74d36f0833e4fc7a3c2d9f895c45041">
+      <div id="im-c3e1cdde85fc452fb47d2fbcecf244c2">
         <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928450, type: "banner", display: "inline", elementid: "im-e74d36f0833e4fc7a3c2d9f895c45041" })</script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930042, type: "banner", display: "inline", elementid: "im-c3e1cdde85fc452fb47d2fbcecf244c2" })</script>
       </div>
     </div>
     {{ end }}
@@ -35,11 +35,11 @@
       <h2 class="toc-title">目次</h2>
       {{ .TableOfContents }}
     </nav>
-    <!-- 目次直下広告（スマホ） -->
+    <!-- ブログ-目次下1-SP -->
     <div class="d-block d-md-none text-center my-2">
-      <div id="im-c69270510dab4ace888edc3ff889546a">
+      <div id="im-f79753077e8f4c1081932d8e3a037b1f">
         <script async src="https://imp-adedge.i-mobile.co.jp/script/v1/spot.js?20220104"></script>
-        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1928449, type: "banner", display: "inline", elementid: "im-c69270510dab4ace888edc3ff889546a" })</script>
+        <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930043, type: "banner", display: "inline", elementid: "im-f79753077e8f4c1081932d8e3a037b1f" })</script>
       </div>
     </div>
     {{ end }}
@@ -80,5 +80,5 @@
 {{ end }}
 
 {{ define "foot-extra" }}
-<script src="{{ "js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
+<script src="{{ " js/code-block.js" | relURL }}?v={{ now.Unix }}" defer></script>
 {{ end }}
