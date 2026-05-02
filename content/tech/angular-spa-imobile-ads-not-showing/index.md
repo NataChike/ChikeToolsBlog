@@ -1,6 +1,6 @@
 ---
 title: "【Angular】SPAでi-mobile広告が表示されない原因と対処法"
-date: 2026-04-30
+date: 2026-05-02
 draft: false
 slug: "angular-spa-imobile-ads-not-showing"
 keywords: ["i-mobile", "広告", "アフィリエイト", "Google Adsense", "アドセンス", "SPA", "Angular"]
@@ -110,7 +110,7 @@ export class AdFooter implements AfterViewInit {
 
 ## おわりに
 
-今回は、SPA(Angular)で広告を表示する際に詰まったの、
-でそれの対処法の共有をしました。
+今回は、SPA(Angular)で広告を表示する際に詰まったので、
+それの対処法の共有をしました。
 ほかの広告サービスではどうなるのかわかりませんが、
 何かしら役に立てれたら幸いです。
