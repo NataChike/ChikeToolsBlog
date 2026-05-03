@@ -1,14 +1,14 @@
 ---
-title: "TailScailを使ってVPN構築してみた"
+title: "【簡単】TailscaleでVPN構築して自宅NASに外出先からアクセスする"
 date: 2026-05-03
 draft: false
 slug: "tailscale-vpn-setup"
-keywords: ["tailscail", "vpn", "nas", "ubuntu", "rasberrypi"]
+keywords: ["Tailscale", "vpn", "nas", "ubuntu", "rasberrypi"]
 ---
 
 先日raspberry pi4にNASを構築したのですが、
 ローカル環境外からも接続したいと思ったので、
-tailscailを導入してVPN接続できるようにしたいと思います。
+Tailscaleを導入してVPN接続できるようにしたいと思います。
 
 <!--more-->
 
@@ -20,7 +20,7 @@ tailscailを導入してVPN接続できるようにしたいと思います。
 - ストレージ:外付けSSD（500GB）
 - OS:Ubuntu（）
 - ミドルウェア:samba
-- ソフトウェア:TailScail
+- ソフトウェア:Tailscale
 
 sambaを用いたNAS構築については以下記事に書かれているので、
 見ていない方は是非ご覧ください！
@@ -28,11 +28,11 @@ sambaを用いたNAS構築については以下記事に書かれているので
 [【Raspberry Pi】SambaでNASを構築してスマホの容量不足を解消する]({{< relref "raspberry-pi-samba-nas-setup" >}})
 
 
-## tailscailについて
+## Tailscaleについて
 
-TailScailは簡単にVPNを構築できるソフトウェアです。
+Tailscaleは簡単にVPNを構築できるソフトウェアです。
 WireGuardというVPN技術が使われており、
-VPNを繋ぎたい各端末にTailScailをインストールすることで、
+VPNを繋ぎたい各端末にTailscaleをインストールすることで、
 簡単にVPN接続をすることができます。
 
 
@@ -40,26 +40,26 @@ VPNを繋ぎたい各端末にTailScailをインストールすることで、
 
 導入手順は以下の通りです。（割と簡単！）
 
-1. NAS（自分の場合はラズパイ4）にTailScailをインストール
-2. TailScailにアカウント登録
-3. 接続元端末（自分の場合はiPhone）にTailScailをインストール
-4. 接続元端末のTailScailから先ほど作成したアカウントにログイン
+1. NAS（自分の場合はラズパイ4）にTailscaleをインストール
+2. Tailscaleにアカウント登録
+3. 接続元端末（自分の場合はiPhone）にTailscaleをインストール
+4. 接続元端末のTailscaleから先ほど作成したアカウントにログイン
 5. VPN有効化
 6. 接続テスト
 
 
-### NASにTailScailをインストール
+### NASにTailscaleをインストール
 
-まずはNASに以下コマンドを実行してTailScailをインストールします。
+まずはNASに以下コマンドを実行してTailscaleをインストールします。
 
 ```bash
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
 
 
-### TailScailにアカウント登録
+### Tailscaleにアカウント登録
 
-TailScailをインストールしたら、以下コマンドを実行します。
+Tailscaleをインストールしたら、以下コマンドを実行します。
 
 ```bash
 sudo tailscale up
@@ -77,16 +77,16 @@ tailscale ip -4
 ```
 
 
-### 接続元端末にTailScailをインストール
+### 接続元端末にTailscaleをインストール
 
-次に接続元端末（自分の場合はiPhone）にTailScailをインストールします。
-iPhoneの場合はAppStoreで「TailScail」と検索して、
+次に接続元端末（自分の場合はiPhone）にTailscaleをインストールします。
+iPhoneの場合はAppStoreで「Tailscale」と検索して、
 以下のようなアプリをインストールします。
 
-![アプリ「TailScail」](tail-scail-app.PNG)
+![アプリ「Tailscale」](tail-scail-app.PNG)
 
 
-### 接続元端末のTailScailから先ほど作成したアカウントにログイン
+### 接続元端末のTailscaleから先ほど作成したアカウントにログイン
 
 インストールしたらアプリを開き、
 先ほど登録したアカウントでログインします。
@@ -134,6 +134,6 @@ iPhoneでの接続方法は以下です。
 
 今回はNASをローカル環境外から接続できるようにVPNを構築してみました。
 VPNの構築と聞くとすごく難しいイメージがありましたが、
-TailScailを使うことで簡単に構築をすることができました！
+Tailscaleを使うことで簡単に構築をすることができました！
 NAS用途以外でも、シンプルにサーバにSSH接続もできるので、
 セキュリティには気を付けながら、これから利用していきたいと思います！
