@@ -1,5 +1,5 @@
 ---
-title: "【簡単】TailscaleでVPN構築して自宅NASに外出先からアクセスする"
+title: "【Raspberry Pi】TailscaleでVPN構築して外からNASに接続する方法"
 date: 2026-05-03
 draft: false
 slug: "tailscale-vpn-setup"
@@ -16,11 +16,11 @@ Tailscaleを導入してVPN接続できるようにしたいと思います。
 
 今回VPNを構築する上での環境は以下のとおりです。 
 
-- ハードウェア:raspberry pi 4（メモリ4GB）
-- ストレージ:外付けSSD（500GB）
-- OS:Ubuntu（）
-- ミドルウェア:samba
-- ソフトウェア:Tailscale
+- ハードウェア：raspberry pi 4（メモリ4GB）
+- ストレージ：外付けSSD（500GB）
+- OS：Ubuntu 25.04 
+- ミドルウェア：samba
+- ソフトウェア：Tailscale
 
 sambaを用いたNAS構築については以下記事に書かれているので、
 見ていない方は是非ご覧ください！
