@@ -5,6 +5,7 @@ draft: false
 slug: "raspberry-pi-samba-nas-setup"
 keywords: ["rasberrypi", "samba", "nas", "ssd"]
 ---
+
 先日スマホの容量がマックスになってしまい動画撮影が途中で途切れてしまいました。。 
 なので、今回は前から気になっていたNASを構築して、容量不足を解消したいと思います。
 
