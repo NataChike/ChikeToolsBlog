@@ -79,11 +79,22 @@ Use `man -k' or `info' to find out more about commands not in this list.
 
 A star (*) next to a name means that the command is disabled.
 
- job_spec [&]                                                                                                          history [-c] [-d offset] [n] or history -anrw [filename] or history -ps arg [arg...]
- (( expression ))                                                                                                      if COMMANDS; then COMMANDS; [ elif COMMANDS; then COMMANDS; ]... [ else COMMANDS; ] fi
- . filename [arguments]                                                                                                jobs [-lnprs] [jobspec ...] or jobs -x command [args]
- :                                                                                                                     kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]
- [ arg... ]                                                                                                            let arg [arg ...]
+ job_spec [&]
+ (( expression ))
+ . filename [arguments]
+ :
+ [ arg... ]
+ [[ expression ]]
+ alias [-p] [name[=value] ... ]
+ bg [job_spec ...]
+ bind [-lpsvPSVX] [-m keymap] [-f filename] [-q name] [-u name] [-r keyseq] [-x
+ break [n]
+ builtin [shell-builtin [arg ...]]
+ caller [expr]
+ case WORD in [PATTERN [| PATTERN]...) COMMANDS ;;]... esac
+ cd [-L|[-P [-e]] [-@]] [dir]
+ command [-pVv] command [arg ...]
+ compgen [-abcdefgjksuv] [-o option] [-A action] [-G globpat] [-W wordlist] [-F
 ```
 
 ※かなり長いので一部抜粋
