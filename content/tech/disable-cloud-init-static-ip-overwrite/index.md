@@ -1,12 +1,12 @@
 ---
-title: "【Linux】サーバの固定IP化"
+title: "【Ubuntu】cloud-initで固定IP設定が上書きされる問題"
 date: 2026-05-03
 draft: false
-slug: "setting-static-ip"
+slug: "disable-cloud-init-static-ip-overwrite"
 keywords: ["Linux", "Ubuntu", "staticip"]
 ---
 
-いつものようにRaspberry Pi4にSSHで接続しようとしたら、
+いつものようにRaspberry Pi4（Ubuntu 22.04 Server）にSSHで接続しようとしたら、
 接続先が見つからないと言われました。
 ラズパイのIPが変更されていたのが原因でした。
 今回はIPを**しっかりと**固定する方法を話します。
@@ -20,7 +20,7 @@ keywords: ["Linux", "Ubuntu", "staticip"]
 割と初めの段階でIPを固定化していました。
 以下のような手順でIPの固定化を行っていました。
 
-1. netplan配下に50-cloud-init.yamlを追加
+1. netplan配下に50-cloud-init.yamlを追加（ない場合は）
 2. 50-cloud-init.yamlにIP固定化の設定を記載
 
 上記方法で固定IP化が出来ていたのですが、いつの間にか別IPに変化していました。。
@@ -44,7 +44,7 @@ IPが変化したのは50-cloud-init.yamlが自動で更新されたことが原
 2. 99-disable-network-config.cfgにcloud-initを更新させないための設定を記載
 
 以下のように記載します。
-```bash
+```99-disable-network-config.cfg
 network: {config: disable}
 ```
 
