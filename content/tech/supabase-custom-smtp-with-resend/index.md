@@ -1,6 +1,6 @@
 ---
 title: "【Resend】supabaseのカスタムSMTPにResendを使ってみた"
-date: 2026-05-17
+date: 2026-05-16
 draft: false
 slug: "supabase-custom-smtp-with-resend"
 keywords: ["supabase", "Resend", "smtp", "カスタムドメイン"]
