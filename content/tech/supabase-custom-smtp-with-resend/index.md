@@ -19,12 +19,12 @@ supabaseとResendの紐づけを行っていきます。
 メールアドレスをカスタムドメインに変更することです。
 supabaseのデフォルトメールだと以下のようなメールアドレスになります。
 
-**Supabase Auth<noreply@mail.app.supabase.io>**
+**noreply@mail.app.supabase.io**
 
 これだと、ちけの便利ツールから送られてきたかがわからないので、
 以下のようなメールアドレスに変更したいと思います。
 
-**ちけの便利ツール<auth@chiketools.com>**
+**auth@chiketools.com**
 
 
 ## Resendとは
