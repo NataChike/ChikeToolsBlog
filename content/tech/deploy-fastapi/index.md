@@ -11,7 +11,7 @@ keywords: ["fastapi", "deploy", "python", "venv", "nginx", "gunicorn", "github"]
 
 <!--more-->
 
-##　環境
+## 環境
 
 今回のデプロイ時の環境は以下です。
 
@@ -24,7 +24,7 @@ keywords: ["fastapi", "deploy", "python", "venv", "nginx", "gunicorn", "github"]
 - Gitホスティングサービス:GitHub
 
 
-##　デプロイ手順
+## デプロイ手順
 
 以下がデプロイの流れです。
 
@@ -59,7 +59,7 @@ requirements.txtだけサーバに送れば
 ![requirements.txt](requirements.txt.png)
 
 
-###　.gitignoreを設定
+### .gitignoreを設定
 
 gitignoreにgithub上に公開したくないファイルを設定します。
 今回はvenvと.envファイルは公開したくないので、以下のように記載します。
@@ -261,7 +261,7 @@ sudo systemctl restart nginx
 
 これでFastAPIのデプロイが完了です！
 
-##　おわりに
+## おわりに
 
 今回はFastAPIのデプロイについて書いてみました。
 かなり長くなってしまいましたが、手順を一つ一つある程度丁寧に書いたつもりなので、
