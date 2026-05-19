@@ -64,7 +64,7 @@ requirements.txtだけサーバに送れば
 gitignoreにgithub上に公開したくないファイルを設定します。
 今回はvenvと.envファイルは公開したくないので、以下のように記載します。
 
-```.gitignore
+```bash
 .env
 venv
 ```
