@@ -2,7 +2,7 @@
 title: "【Supabase×React】 認証機能実装してみた２（ログイン/ログアウト編）"
 date: 2026-06-02
 draft: false
-slug: "supabase-react-certification-1"
+slug: "supabase-react-certification-2"
 keywords: ["supabase", "React", "サインアップ", "ログイン", "ログアウト"]
 ---
 
