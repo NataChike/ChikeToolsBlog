@@ -33,11 +33,11 @@
           </time>
 
           <p class="post-card-summary">
-            {{ $summary := .Summary }}
-            {{ if gt (len $summary) 60 }}
-              {{ slice $summary 0 60 }}...
+            {{ $text := .Summary | plainify }}
+            {{ if gt (len $text) 60 }}
+              {{ $text | truncate 60 }}
             {{ else }}
-              {{ $summary }}
+              {{ $text }}
             {{ end }}
           </p>
 
