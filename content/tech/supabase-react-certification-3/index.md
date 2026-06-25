@@ -1,6 +1,6 @@
 ---
 title: "【Supabase×React】 認証機能実装してみた３（パスワードリセット編）"
-date: 2026-06-02
+date: 2026-06-25
 draft: false
 slug: "supabase-react-certification-3"
 keywords: ["supabase", "React", "パスワードリセット"]
