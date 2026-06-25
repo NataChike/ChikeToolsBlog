@@ -79,7 +79,7 @@ export default function Login() {
 
     //ログインボタンを押したときの処理
     const handleLogin = async () => {
-        //処理返し前にloadingをtrueにすることでボタンを「Loading...」表示に
+        //処理開始前にloadingをtrueにすることでボタンを「Loading...」表示に
         setLoading(true);
 
         //ここでSupabaseのパスワード利用サインイン関数を呼び出す。
