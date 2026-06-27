@@ -153,7 +153,7 @@ main article a:hover {
 .sidebar {
   position: sticky;
   top: 16px;
-  max-height: calc(100vh - 90px - 1rem);
+  max-height: calc(100vh - 16px - 1rem);
   overflow-y: auto;
   scrollbar-width: none; /* Firefox */
 }
