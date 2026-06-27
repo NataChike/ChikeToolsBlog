@@ -46,6 +46,27 @@
 
     {{ .ContentWithoutSummary }}
   </article>
+
+  <!-- 関連記事 -->
+  {{ $related := .Site.RegularPages.Related . | first 5 }}
+  {{ if not $related }}
+    {{ $related = (where .Site.RegularPages "Section" .Section) | shuffle | first 5 }}
+    {{ $related = where $related "Permalink" "ne" .Permalink }}
+  {{ end }}
+  {{ if $related }}
+  <section class="related-articles mt-5">
+    <h2 class="related-articles-title">関連記事</h2>
+    <div class="related-articles-list">
+      {{ range $related }}
+      <a href="{{ .RelPermalink }}" class="related-article-card">
+        <span class="related-article-section">{{ .Section }}</span>
+        <span class="related-article-name">{{ .Title }}</span>
+        <span class="related-article-date">{{ .Date.Format "2006.01.02" }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
 </div>
 
 <!-- サイドバー -->

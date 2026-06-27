@@ -17,3 +17,16 @@ description = "ちけのブログはちけの便利ツールの管理者がIT技
     style = "monokai"
   [markup.goldmark.renderer]
     hardWraps = true
+
+[related]
+  includeNewer = true
+  threshold = 50
+  toLower = false
+
+  [[related.indices]]
+    name = "keywords"
+    weight = 100
+
+  [[related.indices]]
+    name = "date"
+    weight = 10
