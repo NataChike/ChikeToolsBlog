@@ -152,7 +152,9 @@ main article a:hover {
 /* ===== サイドバー ===== */
 .sidebar {
   position: sticky;
-  top: 90px;
+  top: 60px;
+  max-height: calc(100vh - 90px - 1rem);
+  overflow-y: auto;
 }
 
 .sidebar-box {
