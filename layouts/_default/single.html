@@ -47,26 +47,25 @@
     {{ .ContentWithoutSummary }}
   </article>
 
-  <!-- 関連記事 -->
+  <!-- 関連記事（スマホ用） -->
   {{ $related := .Site.RegularPages.Related . | first 5 }}
   {{ if not $related }}
-    {{ $related = (where .Site.RegularPages "Section" .Section) | shuffle | first 5 }}
+    {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
     {{ $related = where $related "Permalink" "ne" .Permalink }}
   {{ end }}
   {{ if $related }}
-  <section class="related-articles mt-5">
-    <h2 class="related-articles-title">関連記事</h2>
-    <div class="related-articles-list">
+  <section class="related-articles-sp d-block d-lg-none mt-4">
+    <h2 class="related-articles-sp-title">関連記事</h2>
+    <ul class="related-articles-sp-list">
       {{ range $related }}
-      <a href="{{ .RelPermalink }}" class="related-article-card">
-        <span class="related-article-section">{{ .Section }}</span>
-        <span class="related-article-name">{{ .Title }}</span>
-        <span class="related-article-date">{{ .Date.Format "2006.01.02" }}</span>
-      </a>
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
       {{ end }}
-    </div>
+    </ul>
   </section>
   {{ end }}
+
 </div>
 
 <!-- サイドバー -->
@@ -79,6 +78,24 @@
       <nav class="toc toc-side">
         {{ .TableOfContents }}
       </nav>
+    </section>
+    {{ end }}
+
+    {{ $related := .Site.RegularPages.Related . | first 5 }}
+    {{ if not $related }}
+      {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
+      {{ $related = where $related "Permalink" "ne" .Permalink }}
+    {{ end }}
+    {{ if $related }}
+    <section class="sidebar-box mb-4">
+      <h3 class="sidebar-title">関連記事</h3>
+      <ul class="sidebar-related-list">
+        {{ range $related }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{ end }}
+      </ul>
     </section>
     {{ end }}
 
