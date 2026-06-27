@@ -1,7 +1,7 @@
 ---
 title: "【Supabase×JWT】 SupabaseのJWT署名が秘密鍵暗号方式から公開鍵暗号方式に"
 date: 2026-06-26
-draft: false
+draft: true
 slug: "supabase-jwt"
 keywords: ["supabase", "jwt", "秘密鍵暗号方式", "公開鍵暗号方式"]
 ---
