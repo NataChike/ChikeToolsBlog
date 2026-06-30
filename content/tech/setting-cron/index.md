@@ -9,6 +9,8 @@ keywords: ["cron", "/etc/cron.d", "schedule", "linux", "python"]
 最近、定期的に天気通知をするLINEBOTを作成したのですが、
 その際に初めてcronに触れ、いろいろ調べたのでまとめたいと思います。
 
+<!--more-->
+
 ## cronの基本
 
 cronはLinuxやUnix系OSで利用できるジョブスケジューラです。
