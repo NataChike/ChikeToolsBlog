@@ -1,5 +1,5 @@
 ---
-title: "ReactでCSSが効かない原因はBootstrap？importの順番で解決した話"
+title: "【React】CSSが効かない原因はBootstrap？importの順番で解決した話"
 date: 2026-07-20
 draft: false
 slug: "react-css-import"
@@ -49,7 +49,7 @@ export default function Dashboard() {
 CSSは後から読み込まれたものほど優先度が高くなります。
 今回のように、自分のCSSよりもBootstrapのCSSを後からimportすると、
 BootstrapのCSSのほうが優先度が高くなります。
-
+※ただし、!importantをCSS側に付与すれば、そちらが優先されます。
 
 ## 対処法
 CSSには後から読み込まれたほうが優先度が高くなる。というルールがあるので、
