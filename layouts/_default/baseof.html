@@ -25,8 +25,10 @@
 
   <meta name="google-site-verification" content="dIrrBwLV2o-NdNuDC0CJnG01g4_RXQ8My1fXKS4EgAc">
 
+  {{ if .IsPage }}
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7886700851072663"
     crossorigin="anonymous"></script>
+  {{ end }}
   {{ block "head-extra" . }}{{ end }}
 </head>
 
@@ -78,6 +80,7 @@
       </ul>
     </div>
   </div>
+  {{ if .IsPage }}
   <!-- ブログ-ヘッダー下1-PC -->
   <div class="d-none d-md-block text-center my-2">
     <div id="im-491235ece72742c2a8ec1d0cfce2ab5f">
@@ -99,9 +102,11 @@
       <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930040, type: "banner", display: "inline", elementid: "im-81d961e0cf90468ba1b5ccf16f4f3d77" })</script>
     </div>
   </div>
+  {{ end }}
   <!-- メイン -->
   <main class="container-fluid flex-grow-1">
     <div class="row">
+      {{ if .IsPage }}
       <!-- ブログ-サイドバー左1-SP -->
       <div class="col-lg-2 d-none d-lg-block">
         <div id="im-f05b3dcaff3a4a189e7695d82343b3b9">
@@ -109,7 +114,9 @@
           <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1930047, type: "banner", display: "inline", elementid: "im-f05b3dcaff3a4a189e7695d82343b3b9" })</script>
         </div>
       </div>
+      {{ end }}
       {{ block "main" . }}{{ end }}
+      {{ if .IsPage }}
       <!-- ブログ-サイドバー右1-SP -->
       <div class="col-lg-2 d-none d-lg-block">
         <div id="im-dbdefff183444a00b301048ccdd038c5">
@@ -117,7 +124,9 @@
           <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592036, asid: 1930046, type: "banner", display: "inline", elementid: "im-dbdefff183444a00b301048ccdd038c5" })</script>
         </div>
       </div>
+      {{ end }}
     </div>
+    {{ if .IsPage }}
     <!-- ブログ-フッター上1-SP-->
     <div class="d-block d-md-none text-center my-2">
       <div id="im-5ebc4a5f725e43e79846639d94010dfe">
@@ -125,6 +134,7 @@
         <script>(window.adsbyimobile = window.adsbyimobile || []).push({ pid: 84776, mid: 592090, asid: 1930044, type: "banner", display: "inline", elementid: "im-5ebc4a5f725e43e79846639d94010dfe" })</script>
       </div>
     </div>
+    {{ end }}
   </main>
 
   <!-- フッター -->
