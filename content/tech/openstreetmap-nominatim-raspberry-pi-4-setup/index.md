@@ -37,14 +37,14 @@ OSM（OpenStreetMap）データのインポート時にはそれなりにメモ�
 今回の環境ではメモリが4GBしかないため、念のため8GBのswapをSSD上に作成しました。
 （AIに念のためswap作っとけと言われました。）
 
-#### 1. 8GBのswapファイルを作成
+##### 1. 8GBのswapファイルを作成
 ```bash
 sudo fallocate -l 8G /swapfile
 ```
 fallocate は、指定したサイズのファイル領域を確保するコマンドです。
 （自分は今回初めて知りました。。）
 
-#### 2. swapfileの権限を設定
+##### 2. swapfileの権限を設定
 ```bash
 sudo chmod 600 /swapfile
 ```
@@ -52,14 +52,14 @@ sudo chmod 600 /swapfile
 - 所有者: 読み取り・書き込み可能
 - その他: アクセス不可
 
-#### 3. swapfileをswapとして初期化
+##### 3. swapfileをswapとして初期化
 ```bash
 sudo mkswap /swapfile
 ```
 mkswap は、指定した領域をLinuxのswapとして使える形式に初期化するコマンドです。
 （自分は今回初めて知りました。。）
 
-#### 4. swapを有効化
+##### 4. swapを有効化
 ```bash
 sudo swapon /swapfile
 ```
@@ -72,7 +72,7 @@ free -h
 ```
 
 おまけで以下もやっておきました。
-#### 5. 再起動後もswapを有効
+##### 5. 再起動後もswapを有効
 ```bash
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 ```
@@ -90,7 +90,7 @@ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 - sw         → swap用オプション
 - 0 0        → dump/fsckの対象外
 
-#### 6. swapの優先度を下げる
+##### 6. swapの優先度を下げる
 ```bash
 echo 'vm.swappiness=10' | sudo tee /etc/sysctl.d/99-nominatim.conf
 sudo sysctl --system
@@ -100,7 +100,7 @@ Linuxには、RAMにまだ余裕がある段階からswapを使うのか、
 を調整する vm.swappiness という設定があります。
 今回は**vm.swappiness=10**としています。
 値を低めに設定することで、swapよりもRAMを優先的に使うようになります。
-```
+```bash
 /etc/sysctl.d/99-nominatim.conf
 ```
 **/etc/sysctl.d**配下にconfファイルを作成することによって、
@@ -115,13 +115,13 @@ Linuxには、RAMにまだ余裕がある段階からswapを使うのか、
 **kanto-latest.osm.pbf**
 サイズは約488MBでした。
 保存先は、
-```
+```bash
 /opt/nominatim/data
 ```
 としました。
 
 PostgreSQLのデータもSSD上へ永続化するため、
-```
+```bash
 /opt/nominatim/postgres
 ```
 を用意しました。
@@ -133,7 +133,7 @@ Raspberry Piなのでarm64で動作します。
 メモリ4GBという制約があるため、PostgreSQLやGunicornの設定も少し控えめにしました。
 主な設定は以下です。
 （スレッド数を1にしたり、使用するメモリ率を下げたり、Gunicornのワーカー数を下げたり。。）
-```
+```bash
 THREADS=1
 POSTGRES_SHARED_BUFFERS=512MB
 POSTGRES_AUTOVACUUM_WORK_MEM=256MB
@@ -142,7 +142,7 @@ POSTGRES_WORK_MEM=16MB
 POSTGRES_EFFECTIVE_CACHE_SIZE=2GB
 GUNICORN_WORKERS=2
 ```
-上記の設定を踏まえ、コンテナは次のような形で起動しました。
+コンテナは次のような形で起動しました。
 ```bash
 docker run -d \
   --name nominatim \
@@ -172,7 +172,7 @@ docker run -d \
 curl -i http://127.0.0.1:8090/status
 ```
 結果は、
-```
+```bash
 HTTP/1.1 200 OK
 ```
 となり、Nominatim自体は正常に動作していることが確認できました。
@@ -185,7 +185,7 @@ curl -i -G http://127.0.0.1:8090/search \
   --data-urlencode 'limit=1'
 ```
 レスポンスには緯度・経度が返ってきました。
-```
+```bash
 lat: 35.6817442
 lon: 139.7656383
 ```
@@ -206,7 +206,7 @@ Nominatimを試していて分かったのですが、OpenStreetMapのデータ�
 
 もう一つ気になったのが**東京駅**の検索結果です。
 結果そのものは返ってきましたが、OSM上の分類を見ると、
-```
+```bash
 category: highway
 type: footway
 addresstype: road
