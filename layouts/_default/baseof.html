@@ -17,7 +17,7 @@
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta property="og:title" content="{{ .Title }} | ちけのブログ | ちけの便利ツール">
+  <meta property="og:title" content='{{ block "og-title" . }}{{ .Title }} | ちけのブログ | ちけの便利ツール{{ end }}'>
   <meta property="og:description"
     content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">

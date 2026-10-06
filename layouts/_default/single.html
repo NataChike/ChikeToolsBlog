@@ -1,6 +1,8 @@
 {{ define "title" }}
-{{ .Title }} | ちけのブログ | ちけの便利ツール
+{{ .Title }}｜ちけのブログ｜ちけの便利ツール
 {{ end }}
+
+{{ define "og-title" }}{{ .Title }}｜ちけのブログ｜ちけの便利ツール{{ end }}
 
 {{ define "head-extra" }}
 <link rel="stylesheet" href="{{ "css/page.css" | relURL }}?v={{ now.Unix }}">
