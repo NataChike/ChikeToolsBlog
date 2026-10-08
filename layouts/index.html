@@ -7,16 +7,22 @@
 
 {{ define "main" }}
 <div class="col-12">
-  <h2 class="mb-4">カテゴリ</h2>
+  {{ $totalArticles := 0 }}
+  {{ range .Site.Sections }}
+    {{ $totalArticles = add $totalArticles (len .RegularPagesRecursive) }}
+  {{ end }}
+  <h2 class="mb-4">カテゴリ <small class="text-muted fs-6">全カテゴリ合計 {{ $totalArticles }}件</small></h2>
   <div class="row">
     {{ range .Site.Sections }}
-      {{ if gt (len .Pages) 0 }}
+      {{ $articleCount := len .RegularPagesRecursive }}
+      {{ if gt $articleCount 0 }}
         <div class="col-md-6 col-lg-4 mb-4">
           <section class="category-card h-100">
             <div class="category-card-body">
 
               <h3 class="category-card-title">
                 {{ .Title }}
+                <small class="text-muted fs-6">{{ $articleCount }}件</small>
               </h3>
 
               <ul class="category-card-list">
