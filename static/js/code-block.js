@@ -16,13 +16,11 @@ document.addEventListener("DOMContentLoaded", () => {
     button.className = "copy-button";
     button.textContent = "Copy";
 
-    button.addEventListener("click", () => {
-      // 行番号を除いたテキストを取得
-      const lines = [...code.querySelectorAll("span")]
-        .map(span => span.innerText)
-        .join("\n");
+    button.addEventListener("click", async () => {
+      // コードブロック全体のテキストを取得
+      const text = code.innerText;
 
-      navigator.clipboard.writeText(lines);
+      await navigator.clipboard.writeText(text);
 
       button.textContent = "Copied!";
       setTimeout(() => (button.textContent = "Copy"), 1500);
@@ -31,5 +29,3 @@ document.addEventListener("DOMContentLoaded", () => {
     block.appendChild(button);
   });
 });
-
-
