@@ -39,6 +39,8 @@
         {{ len (replaceRE `\s` "" .Plain) }}文字
       </span>
 
+      {{ $charCount := len (replaceRE `\s` "" .Plain) }}
+      {{ $readingTime := div (add $charCount 499) 500 }}
       <span class="article-date">
         <i class="bi bi-clock"></i>
         約{{ if lt $readingTime 1 }}1{{ else }}{{ $readingTime }}{{ end }}分
