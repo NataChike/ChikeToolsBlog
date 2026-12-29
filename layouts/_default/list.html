@@ -58,10 +58,7 @@
 
             <span>
               <i class="bi bi-clock"></i>
-              {{ $charCount := len (replaceRE `\s` "" .Plain) }}
-              {{ $readingTime := div (add $charCount 499) 500 }}
-
-              約{{ max 1 $readingTime }}分
+              約{{ if lt $readingTime 1 }}1{{ else }}{{ $readingTime }}{{ end }}分
             </span>
           </div>
 
