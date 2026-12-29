@@ -1,6 +1,7 @@
 ---
 title: "GU系インプレッサのマフラーが少ない件について"
 date: 2026-02-01
+lastmod: 2026-12-25
 draft: false
 slug: "impreza-maffler"
 keywords: ["impreza", "maffler", "sti", "sysms", "kakimoto"]

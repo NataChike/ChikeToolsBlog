@@ -19,6 +19,20 @@
 <div class="col-lg-6 col-12">
   <article class="article-content">
     <h1>{{ .Title }}</h1>
+    <!-- 公開日・更新日 -->
+    <div class="article-meta mb-3">
+      <span class="article-date">
+        <i class="bi bi-calendar3"></i>
+        公開日：{{ .Date.Format "2006年01月02日" }}
+      </span>
+
+      {{ if ne (.Date.Format "2006-01-02") (.Lastmod.Format "2006-01-02") }}
+      <span class="article-date">
+        <i class="bi bi-arrow-clockwise"></i>
+        更新日：{{ .Lastmod.Format "2006年01月02日" }}
+      </span>
+      {{ end }}
+    </div>
     {{ if .Summary }}
     <div class="article-summary mb-4">
       {{ .Summary }}
@@ -52,8 +66,8 @@
   <!-- 関連記事（スマホ用） -->
   {{ $related := .Site.RegularPages.Related . | first 5 }}
   {{ if not $related }}
-    {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
-    {{ $related = where $related "Permalink" "ne" .Permalink }}
+  {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
+  {{ $related = where $related "Permalink" "ne" .Permalink }}
   {{ end }}
   {{ if $related }}
   <section class="related-articles-sp d-block d-lg-none mt-4">
@@ -85,8 +99,8 @@
 
     {{ $related := .Site.RegularPages.Related . | first 5 }}
     {{ if not $related }}
-      {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
-      {{ $related = where $related "Permalink" "ne" .Permalink }}
+    {{ $related = where .Site.RegularPages "Section" .Section | shuffle | first 5 }}
+    {{ $related = where $related "Permalink" "ne" .Permalink }}
     {{ end }}
     {{ if $related }}
     <section class="sidebar-box mb-4">
