@@ -19,7 +19,8 @@
 <div class="col-lg-6 col-12">
   <article class="article-content">
     <h1>{{ .Title }}</h1>
-    <!-- 公開日・更新日・文字数 -->
+
+    <!-- 公開日・更新日・文字数・読了時間 -->
     <div class="article-meta mb-3">
       <span class="article-date">
         <i class="bi bi-calendar3"></i>
@@ -37,7 +38,13 @@
         <i class="bi bi-file-text"></i>
         {{ len (replaceRE `\s` "" .Plain) }}文字
       </span>
+
+      <span class="article-date">
+        <i class="bi bi-clock"></i>
+        約{{ .ReadingTime }}分
+      </span>
     </div>
+
     {{ if .Summary }}
     <div class="article-summary mb-4">
       {{ .Summary }}

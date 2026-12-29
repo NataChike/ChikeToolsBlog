@@ -15,6 +15,36 @@
   font-size: 1rem;
 }
 
+.post-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-bottom: 8px;
+  color: #777;
+  font-size: 0.8rem;
+}
+
+.post-card-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.post-card-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #777;
+  font-size: 0.8rem;
+}
+
+.post-card-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 /* ===== 記事カード ===== */
 
 .post-card {
@@ -78,4 +108,3 @@
 .read-more:hover {
   text-decoration: underline;
 }
-
